@@ -1,16 +1,18 @@
-## Hi there 👋
+<img src="https://github.com/DarmorGamz/DarmorGamz/raw/main/images/cool_bar.gif">
 
-<!--
-**QuocHuwng/QuocHuwng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## <picture><img src="https://github.com/DarmorGamz/DarmorGamz/raw/main/images/about_me.gif" width="50px"></picture> **About me**
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1000&pause=100&multiline=true&width=520&height=80&color=9B2ADD&lines=Software+Engineer+|+Builder;Crafting+reliable+systems;Always+learning+something+new..." alt="Typing SVG" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=QuocHuwng&label=Profile%20views&color=0e75b6&style=flat&base=142010" alt="QuocHuwng" />
+</p>
+
+<a href="https://github.com/QuocHuwng">
+  <img height="200" align="center" src="https://awesome-github-stats.azurewebsites.net/user-stats/QuocHuwng?cardType=level&theme=midnight-purple&preferLogin=false&Ring=9B2ADD&Title=9B2ADD" />
+</a>
+<a href="https://github.com/QuocHuwng">
+  <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=QuocHuwng&layout=donut&theme=midnight-purple&ring_color=9B2ADD&title_color=9B2ADD&card_width=320" />
+</a>
+
+<img src="https://github.com/DarmorGamz/DarmorGamz/raw/main/images/cool_bar.gif">
